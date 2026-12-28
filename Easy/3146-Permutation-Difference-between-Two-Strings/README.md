@@ -3,7 +3,7 @@
 **Difficulty:** Easy
 **Language:** C++
 **Problem Link:** [https://leetcode.com/problems/permutation-difference-between-two-strings/](https://leetcode.com/problems/permutation-difference-between-two-strings/)
-**Submitted:** Dec 27, 2026
+**Submitted:** Dec 28, 2026
 
 ## Submission Stats
 
